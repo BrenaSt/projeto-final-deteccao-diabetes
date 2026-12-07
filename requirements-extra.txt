@@ -1,0 +1,3 @@
+# Modelos pré-treinados (tabpfn, tabicl). Instalar DEPOIS do PyTorch:  pip install -r requirements-extra.txt
+tabpfn
+tabicl        # modelo de base tabular alternativo ao TabPFN

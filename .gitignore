@@ -1,0 +1,42 @@
+# A base de dados NÃO pode ser compartilhada publicamente (uso exclusivo da disciplina)
+data/
+*.zip
+*.csv
+*.xlsx
+*.ods
+*.parquet
+
+# Saídas geradas pela execução podem conter amostras da base: ficam fora do repositório
+artifacts/
+submissions/
+reports/
+descartados/
+
+# Modelos treinados e previsões por amostra, em qualquer pasta (podem carregar dados de treino)
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+__pycache__/
+*.pyc
+.venv/
+*.log
+
+# Material de estudo da apresentação (uso interno da equipe)
+docs/Guia de estudo - Apresentação.pdf
+
+# Configuração local de editor, sistema e ferramentas
+.claude/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Credenciais (ex.: chave do TabPFN): NUNCA no repositório nem na pasta de entrega
+.env
+*.key
